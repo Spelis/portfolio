@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>/home/spelis</title>
+    <script src="main.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <meta property="og:title" content="Spelis' Portfolio" />
+    <meta property="og:description" content="My personal website :P" />
+    <meta property="og:url" content="https://spelis.projnull.eu" />
+    <meta property="og:image" content="https://spelis.projnull.eu/noodle.png" />
+  </head>
+  <script>
+    const applyTheme = () => {
+      const theme = localStorage.getItem("theme") || "dark";
+      document.body.classList.toggle("light", theme === "light");
+    };
+
+    const toggleTheme = () => {
+      const isLight = document.body.classList.toggle("light");
+      localStorage.setItem("theme", isLight ? "light" : "dark");
+    };
+
+    window.addEventListener("DOMContentLoaded", applyTheme);
+  </script>
+  <body>
+    <div id="bar">
+        <h1 id="spelis-title">
+  <span class="titleletter">s</span><span class="titleletter">p</span><span class="titleletter">e</span><span class="titleletter">l</span><span class="titleletter">i</span><span class="titleletter">s</span>/ssh
+</h1>
+<div class="nav">
+  <a href="/"> </a>
+  <a href="/ssh_key.html" class="sel"> </a>
+
+</div>
+      <a
+        href="javascript:void(0);"
+        class="themetoggle"
+        onclick="toggleTheme()"
+        style="float: right; text-decoration: none"
+        >🌓</a
+      >
+    </div>
+    <div class="about">
+      <span style="font-size: 21px; overflow-wrap: break-word; word-break: break-all;">
+          <h1>SSH public key:</h1>
+          ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDWyjfyLBQl1c9a4nk4qgjIL4lRA21JJZo6EkrA8DpgIfPXhqSjiUhVmT48Y7Orr16eKL2Z6dvsz9haxqDQKMldx7oAuJmCxVL8GmTIQzOLhHTlguoAkgChQI0MSwu4+uBtj+K6X+oT93dMlAmmKth7mH3JfFphaK6PVm1vREUFXmCvXcXhycoWNjSXhrKCsNfgLNAv+vVgkMLnwCN2TbXIXXIWEeMTvHomA0fxzqHxd941bgAj1b1lG9iVK9PZY5shFmHFhDNYXtxRELi8uzkwq+nXA22eXz3t9YmXNASkynuiaQ8ZitnY32ZJ7G9its/CgQFODNZ9NJvha9lEzRCfcAcz3bogk7ZhZKH4s5FZgCGIvDxiV7mHVkmfY+Td/zDwR+sRHXLS5yq6O/K9FOWy/OqLFvCowIaoFMQ7R/daPWT0KIEFqSRfn/BL9BgyCmtR/aKk/9siqKUFD0DUADD/46MD2UIDA10cjqR5tiQMcvl+SUc+Drqby9401gnjjMt3a9zTPYvXNCH1CZuHBxATUoF2ka78qkfJ4fzXyvV+EaQSV9yVL+KNTwUmISBy5ycrPsbhOFDDxrls2tFyMCg1/1cLF353UzhW3itd3tLR5QXk4JXLjyTjTBpAePumnoyb41Rsk/lrqUJA+2tYE3JloQ91V93YM9JwqKZMirnzMw== elis.eriksson.2010@gmail.com
+      </span>
+    </div>
+  </body>
+</html>

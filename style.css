@@ -1,6 +1,6 @@
 @font-face {
     font-family: "Iosevka Pride";
-    src: url("font.ttf") format("truetype");
+    src: url("https://spelis.projnull.eu/font.ttf") format("truetype");
 }
 
 * {
@@ -9,63 +9,57 @@
 
 
 :root {
-    --rosewater: #f5e0dc;
-    --flamingo: #f2cdcd;
-    --pink: #f5c2e7;
-    --mauve: #cba6f7;
-    --red: #f38ba8;
-    --maroon: #eba0ac;
-    --peach: #fab387;
-    --yellow: #f9e2af;
-    --green: #a6e3a1;
-    --teal: #94e2d5;
-    --teal40: #94e2d540;
-    --sky: #89dceb;
-    --sapphire: #74c7ec;
-    --blue: #89b4fa;
-    --lavender: #b4befe;
-    --text: #cdd6f4;
-    --subtext1: #bac2de;
-    --subtext0: #a6adc8;
-    --overlay2: #9399b2;
-    --overlay1: #7f849c;
-    --overlay0: #6c7086;
-    --surface2: #585b70;
-    --surface1: #45475a;
-    --surface0: #313244;
-    --base: #1e1e2e;
-    --mantle: #181825;
-    --crust: #11111b;
+	--red: #cc241d;
+	--bred: #fb4934;
+	--green: #98971a;
+	--bgreen: #b8bb26;
+	--yellow: #d79921;
+	--byellow: #fabd2f;
+	--blue: #458588;
+	--bblue: #83a598;
+	--purple: #b16286;
+	--bpurple: #d3869b;
+	--aqua: #689d6a;
+	--baqua: #8ec07c;
+    --text: #ebdbb2;
+    --subtext1: #fbf1c7;
+    --subtext0: #ebdbb2;
+    --overlay2: #d5c4a1;
+    --overlay1: #bdae93;
+    --overlay0: #a89984;
+    --surface2: #928374;
+    --surface1: #7c6f64;
+    --surface0: #665c54;
+    --base: #504945;
+    --mantle: #3c3836;
+    --crust: #282828;
 }
 
 body.light {
-    --rosewater: #dc8a78;
-    --flamingo: #dd7878;
-    --pink: #ea76cb;
-    --mauve: #8839ef;
-    --red: #d20f39;
-    --maroon: #e64553;
-    --peach: #fe640b;
-    --yellow: #df8e1d;
-    --green: #40a02b;
-    --teal: #179299;
-    --teal40: #17929940;
-    --sky: #04a5e5;
-    --sapphire: #209fb5;
-    --blue: #1e66f5;
-    --lavender: #7287fd;
-    --text: #4c4f69;
-    --subtext1: #5c5f77;
-    --subtext0: #6c6f85;
-    --overlay2: #7c7f93;
-    --overlay1: #8c8fa1;
-    --overlay0: #9ca0b0;
-    --surface2: #acb0be;
-    --surface1: #bcc0cc;
-    --surface0: #ccd0da;
-    --base: #eff1f5;
-    --mantle: #e6e9ef;
-    --crust: #dce0e8;
+	--red: #cc241d;
+	--bred: #9d0006;
+	--green: #98971a;
+	--bgreen: #79740e;
+	--yellow: #d79921;
+	--byellow: #b57614;
+	--blue: #458588;
+	--bblue: #076678;
+	--purple: #b16286;
+	--bpurple: #8f3f71;
+	--aqua: #689d6a;
+	--baqua: #427b58;
+    --text: #3c3836;
+    --subtext1: #282828;
+    --subtext0: #3c3836;
+    --overlay2: #504945;
+    --overlay1: #665c54;
+    --overlay0: #7c6f64;
+    --surface2: #928374;
+    --surface1: #189984;
+    --surface0: #bdae93;
+    --base: #d5c4a1;
+    --mantle: #ebdbb2;
+    --crust: #fbf1c7;
 }
 
 ::-webkit-scrollbar {
@@ -88,7 +82,7 @@ body.light {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--mauve);
+  background: var(--purple);
 }
 
 
@@ -103,7 +97,7 @@ body.light {
 }
 
 .themetoggle:hover {
-	background: var(--teal40) !important;
+	background: var(--aqua) !important;
 }
 
 body {
@@ -117,23 +111,34 @@ body {
     overflow-x:hidden;
 }
 a {
-    color: var(--blue)
+    color: var(--blue);
+	text-decoration: none;
+}
+
+a.a {
+    color: var(--blue);
+	text-decoration: none;
+}
+a.a::before {
+	color: var(--blue);
+	content: "[";
+}
+a.a::after {
+	color: var(--blue);
+	content: "]";
+}
+
+a.a:hover {
+	text-decoration-thickness: 2px;
+	text-decoration-color: currentColor;
+	text-decoration-line: underline;
+	text-decoration-style:solid;
 }
 
 
 .pj {
-    display: inline-block;
-    align-items: center;
-    justify-content: center;
-    margin:auto auto;
-    max-width: 1000px;
-    overflow-x: scroll;
-    overflow-y: hidden;
-    white-space: nowrap;
-    border-radius: 25px;
-    width: 100%;
-    flex-wrap: nowrap;
-    gap: 1rem;
+    display: block;
+    margin-bottom: 10px;
 }
 
 .blogcontainer {
@@ -156,7 +161,7 @@ a {
 .veryspecial {
     background-clip: text;
     color: transparent;
-    background: -webkit-linear-gradient(45deg, var(--pink), var(--mauve), var(--red), var(--maroon), var(--peach), var(--yellow), var(--green), var(--teal), var(--sky), var(--sapphire), var(--blue), var(--lavender));
+    background: -webkit-linear-gradient(0deg, var(--red), var(--bred), var(--green), var(--bgreen), var(--yellow), var(--byellow), var(--blue), var(--bblue), var(--purple), var(--bpurple), var(--aqua), var(--baqua), var(--red));
     font-weight: 900;
     background-clip: text;
     color: transparent;
@@ -173,52 +178,21 @@ a {
 
 
 .project {
-  display: inline-block;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 0.5em;
-  width: 100%;
-  max-width: 420px;
-  height: 160px;
-  margin: 1em;
-  padding: 1em;
-  border: 3px solid;
-  border-radius: 12px;
-  background-color: rgba(0, 0, 0, 0.3);
-  backdrop-filter: blur(4px);
-  overflow: hidden;
-  transform: scale(0.95);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: fit-content;
+  display: block;
   cursor: pointer;
-  text-align: center;
+  border-bottom: 1px solid transparent;
+}
+.project .text {
+    color: var(--text) !important;
 }
 
 .project:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 12px currentColor;
+    background: currentColor;
 }
 
-.project h3 {
-  margin: 0;
-  font-size: 26px;
-  font-weight: 700;
-  transition: text-shadow 0.3s ease;
-}
-
-.project:hover h3 {
-  text-shadow: 0 0 10px currentColor;
-}
-
-.project small {
-  font-size: 14px;
-  opacity: 0.75;
-}
-
-.project p {
-  margin: 0;
-  font-size: 17px;
-  line-height: 1.3;
-  text-wrap: wrap;
+.project:hover * {
+    color: var(--crust) !important;
 }
 
 .nav {
@@ -231,11 +205,11 @@ a {
     line-height: 25px !important;
     margin:17.3333px 10px;
     font-size: 25px;
-    color:var(--mauve);
+    color:var(--purple);
     text-decoration: none;
 }
 .nav a.sel {
-    color: var(--lavender);
+    color: var(--bpurple);
 }
 
 #bar {
@@ -252,14 +226,31 @@ a {
 #bar h1 {
     font-size:35px;
     font-weight: bold;
-    color: var(--pink);
+    color: var(--purple);
     margin: 0;
     margin-bottom: 10px;
     margin-top: 30px;
 }
 
+h1:has(>.titleletter) {
+    white-space:nowrap;
+}
+
 .titleletter {
-    display: inline-block;
+  display: inline-block;
+  animation: float 1s infinite ease-in-out;
+}
+
+.titleletter:nth-child(1) { animation-delay: 0s; }
+.titleletter:nth-child(2) { animation-delay: 0.1s; }
+.titleletter:nth-child(3) { animation-delay: 0.2s; }
+.titleletter:nth-child(4) { animation-delay: 0.3s; }
+.titleletter:nth-child(5) { animation-delay: 0.4s; }
+.titleletter:nth-child(6) { animation-delay: 0.5s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
 }
 
 .about {
